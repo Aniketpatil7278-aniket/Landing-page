@@ -44,7 +44,6 @@ const menuItems = [
   },
   {
     title: "Resources",
-    dropdown: ["Blog", "FAQ", "Contact"],
   },
 ];
 

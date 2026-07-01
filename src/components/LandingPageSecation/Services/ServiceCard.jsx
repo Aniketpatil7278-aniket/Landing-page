@@ -1,0 +1,33 @@
+import { Box, Card, CardContent, IconButton, Typography } from "@mui/material";
+import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
+
+const ServiceCard=({item})=>{
+    const Icon=item.icon;
+    return (
+      <Card
+        elevation={0}
+        className="h-full rounded-3xl border border-gray-200 transition-all  duration-300 hover:shadow-xl hover:translate-y-2 cursor-pointer"
+      >
+        <CardContent className="flex flex-col h-full p-8">
+          <Box className="w-16 h-16 rounded-2xl bg-teal-50 flex items-center justify-center mb-6">
+            <Icon sx={{ fontSize: 34, color: "#0D9488" }} />
+          </Box>
+          <Typography sx={{ fontSize: 28, fontWeight: 800 }}>
+            {item.title}
+          </Typography>
+          <Typography
+            color="text.secondary"
+            sx={{ mt: 2, lineHeight: 1.2, flexGrow: 1 }}
+          >
+            {item.description}
+          </Typography>
+          <Box className="flex justify-end mt-6">
+            <IconButton sx={{ bgcolor: "#F3F4F6" }}>
+                <ArrowForwardIosIcon sx={{fontSize:18}}/>
+            </IconButton>
+          </Box>
+        </CardContent>
+      </Card>
+    );
+}
+export default ServiceCard;
