@@ -5,19 +5,19 @@ const ServiceCard=({item})=>{
     const Icon=item.icon;
     return (
       <Card
-        elevation={0}
-        className="h-full rounded-3xl border border-gray-200 transition-all  duration-300 hover:shadow-xl hover:translate-y-2 cursor-pointer"
+        elevation={1}
+        className="h-full rounded-4xl border border-gray-200 transition-all  duration-300 hover:shadow-xl hover:translate-y-2 cursor-pointer"
       >
         <CardContent className="flex flex-col h-full p-8">
           <Box className="w-16 h-16 rounded-2xl bg-teal-50 flex items-center justify-center mb-6">
             <Icon sx={{ fontSize: 34, color: "#0D9488" }} />
           </Box>
-          <Typography sx={{ fontSize: 28, fontWeight: 800 }}>
+          <Typography sx={{ fontSize: 28, fontWeight: 800 ,lineHeight:1.2}}>
             {item.title}
           </Typography>
           <Typography
             color="text.secondary"
-            sx={{ mt: 2, lineHeight: 1.2, flexGrow: 1 }}
+            sx={{ mt: 1.5, lineHeight: 1.2, flexGrow: 1 }}
           >
             {item.description}
           </Typography>

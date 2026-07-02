@@ -8,7 +8,7 @@ const Services = () => {
       className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-20 "
     >
       <Typography
-        sx={{ color: "#0D9488", fontSize: 15, fontWeight: 600, mb: 2 }}
+        sx={{ color: "#0D9488", fontSize: 15, fontWeight: 600, mb: 1 }}
       >
         EVERYTHING YOU NEED FOR BETTER HEALTHCARE
       </Typography>
@@ -18,7 +18,6 @@ const Services = () => {
           fontWeight: 700,
           mb: 8,
           maxWidth: 900,
-          lineHeight: 1.25,
           fontSize: { xs: "28px", sm: "30px", md: "38px", lg: "38px" },
         }}
       >

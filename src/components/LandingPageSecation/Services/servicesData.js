@@ -1,10 +1,9 @@
 import MedicalServicesOutlinedIcon from "@mui/icons-material/MedicalServicesOutlined";
 import BiotechOutlinedIcon from "@mui/icons-material/BiotechOutlined";
-import MedicationOutlinedIcon from "@mui/icons-material/MedicationOutlined";
-import DescriptionOutlinedIcon from "@mui/icons-material/DescriptionOutlined";
-import ShieldOutlinedIcon from "@mui/icons-material/ShieldOutlined";
-import MonitorHeartOutlinedIcon from "@mui/icons-material/MonitorHeartOutlined";
-
+import VaccinesOutlinedIcon from "@mui/icons-material/VaccinesOutlined";
+import CreateNewFolderOutlinedIcon from "@mui/icons-material/CreateNewFolderOutlined";
+import VerifiedUserOutlinedIcon from "@mui/icons-material/VerifiedUserOutlined";
+import SettingsRemoteOutlinedIcon from "@mui/icons-material/SettingsRemoteOutlined";
 const services = [
   {
     title: "Doctor Consultation",
@@ -20,22 +19,22 @@ const services = [
     title: "Online Pharmacy",
     description:
       "Order medicines online and get them delivered to your doorstep.",
-    icon: MedicationOutlinedIcon,
+    icon: VaccinesOutlinedIcon,
   },
   {
     title: "Health Records",
     description: "Access prescriptions, reports and medical history securely.",
-    icon: DescriptionOutlinedIcon,
+    icon: CreateNewFolderOutlinedIcon,
   },
   {
     title: "Insurance Claims",
     description: "Verify coverage, file claims and track approvals.",
-    icon: ShieldOutlinedIcon,
+    icon: VerifiedUserOutlinedIcon,
   },
   {
     title: "Remote Monitoring",
     description: "Track your vitals and stay connected with your care team.",
-    icon: MonitorHeartOutlinedIcon,
+    icon: SettingsRemoteOutlinedIcon,
   },
 ];
 
