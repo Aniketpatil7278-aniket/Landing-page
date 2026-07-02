@@ -4,7 +4,6 @@ import { Box, colors, Typography } from "@mui/material";
 
 const NetworkCard=({item , last})=>{
     const Icon=item.icon;
-    console.log(item.icon)
     return (
       <Box className="relative flex flex-col items-center text-center ">
         {/* circle icon */}

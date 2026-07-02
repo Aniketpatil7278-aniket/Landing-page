@@ -5,7 +5,7 @@ const Services = () => {
   return (
     <Box
       component="section"
-      className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-20 "
+      className="max-w-350 mx-auto px-4 sm:px-6 lg:px-8 py-20 "
     >
       <Typography
         sx={{ color: "#0D9488", fontSize: 15, fontWeight: 600, mb: 1 }}

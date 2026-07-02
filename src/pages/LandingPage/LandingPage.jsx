@@ -5,12 +5,15 @@ import Services from "../../components/LandingPageSecation/Services/Services";
 import HealthcareNetwork from "../../components/LandingPageSecation/HealthcareNetwork/HealthcareNetwork";
 const LandingPage=()=>{
     return (
-      <div>
+      <div className="min-h-screen bg-white">
         <Navbar />
-        <Hero />
-        <SearchSection />
-        <Services />
-        <HealthcareNetwork />
+
+        <main className="overflow-x-hidden">
+          <Hero />
+          <SearchSection />
+          <Services />
+          <HealthcareNetwork />
+        </main>
       </div>
     );
 }

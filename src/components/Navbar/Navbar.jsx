@@ -90,7 +90,7 @@ const Navbar = () => {
       >
         <Toolbar
           className="
-            max-w-[1400px]
+            max-w-350
             mx-auto
             w-full
             h-20

@@ -15,7 +15,7 @@ const Hero = () => {
   return (
     <Box
       component="section"
-      className="max-w-[1400px] mx-auto px-5 md:px-8 lg:px-12 py-10 lg:py-20"
+      className="max-w-350 mx-auto px-5 md:px-8 lg:px-12 py-10 lg:py-20"
     >
       <Grid container spacing={6}>
         <Grid size={{ xs: 12, lg: 6 }}>
@@ -205,7 +205,7 @@ const Hero = () => {
             <img
               src={heroImage}
               alt="docter img"
-              className="w-fit max-w-[700px] "
+              className="w-fit max-w-175 "
             />
             <Box
               className="

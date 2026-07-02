@@ -25,7 +25,7 @@ const SearchSection = () => {
   return (
     <Box
       className="
-      max-w-[1400px]
+      max-w-350
       mx-auto
       px-4
       sm:px-6
