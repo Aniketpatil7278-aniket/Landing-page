@@ -20,7 +20,7 @@ const ChooseCard = ({ item }) => {
 
         {/*icon  */}
         <Box className="flex items-center gap-4 mb-5">
-          <Box className="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center flex-shrink-0">
+          <Box className="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center ">
             <Icon icon={item.icon} width={28} height={28} color="#0D9488" />
           </Box>
 

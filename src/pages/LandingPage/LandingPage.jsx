@@ -5,6 +5,7 @@ import Services from "../../components/LandingPageSecation/Services/Services";
 import HealthcareNetwork from "../../components/LandingPageSecation/HealthcareNetwork/HealthcareNetwork";
 import ChooseUs from "../../components/LandingPageSecation/ChooseUs/ChooseUs";
 import Statistics from "../../components/LandingPageSecation/Statistics/Statistics";
+import Testimonials from "../../components/LandingPageSecation/Testimonials/Testimonials";
 const LandingPage=()=>{
     return (
       <div className="min-h-screen bg-white">
@@ -17,6 +18,7 @@ const LandingPage=()=>{
           <HealthcareNetwork />
           <ChooseUs />
           <Statistics />
+          <Testimonials />
         </main>
       </div>
     );
