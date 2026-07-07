@@ -12,6 +12,11 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
+    "@iconify-react/hugeicons": "^1.0.9",
+    "@iconify-react/material-symbols": "^1.0.24",
+    "@iconify-react/material-symbols-light": "^1.0.24",
+    "@iconify-react/tabler": "^1.0.9",
+    "@iconify/react": "^6.0.2",
     "@mui/icons-material": "^9.1.1",
     "@mui/material": "^9.1.2",
     "@tailwindcss/vite": "^4.3.1",

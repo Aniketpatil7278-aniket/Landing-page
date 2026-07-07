@@ -81,7 +81,7 @@ const SearchSection = () => {
               fullWidth
               placeholder="Search Doctors, Specialities, Clinics and Hospitals..."
               slotProps={{
-                input:{startAdornment:(<SearchIcon position="end"/>)}
+                input:{startAdornment:(<SearchIcon position="start"/>)}
               }}
               sx={{
                 "& .MuiOutlinedInput-root": {

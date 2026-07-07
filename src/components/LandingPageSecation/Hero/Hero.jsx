@@ -1,11 +1,11 @@
 import AutoAwesomeIcon from "@mui/icons-material/AutoAwesome";
 import CalendarTodayIcon from "@mui/icons-material/CalendarToday";
-import VideocamIcon from '@mui/icons-material/Videocam';
+import VideocamIcon from "@mui/icons-material/Videocam";
 import VerifiedUserOutlinedIcon from "@mui/icons-material/VerifiedUserOutlined";
 import VerifiedOutlinedIcon from "@mui/icons-material/VerifiedOutlined";
 import LockOpenOutlinedIcon from "@mui/icons-material/LockOpenOutlined";
 import SupportAgentOutlinedIcon from "@mui/icons-material/SupportAgentOutlined";
-import PersonSearchOutlinedIcon from '@mui/icons-material/PersonSearchOutlined';
+import PersonSearchOutlinedIcon from "@mui/icons-material/PersonSearchOutlined";
 import VideocamOutlinedIcon from "@mui/icons-material/VideocamOutlined";
 import ScienceOutlinedIcon from "@mui/icons-material/ScienceOutlined";
 import heroImage from "../../../assets/heroImage.png";
@@ -199,27 +199,47 @@ const Hero = () => {
           </Grid>
         </Grid>
 
-        {/* right  */}
+        {/* Right */}
         <Grid size={{ xs: 12, lg: 6 }}>
           <Box className="relative flex justify-center">
-            <img
-              src={heroImage}
-              alt="docter img"
-              className="w-fit max-w-175 "
-            />
+            {/* Image Wrapper */}
+            <Box className="relative inline-block">
+              <img
+                src={heroImage}
+                alt="doctor img"
+                className="block max-w-175 w-full h-auto"
+              />
+
+              {/* Bottom Gradient */}
+              <Box
+                sx={{
+                  position: "absolute",
+                  bottom: 0,
+                  left: 0,
+                  right: 0,
+                  height: "140px",
+                  background:
+                    "linear-gradient(to top, #fff 0%, rgba(255,255,255,0) 100%)",
+                  pointerEvents: "none",
+                }}
+              />
+            </Box>
+
+            {/* Consult Online */}
             <Box
               className="
-              absolute
-              top-6
-              right-2
-              bg-white
-              rounded-3xl
-              shadow-lg
-              px-5
-              py-3
-              flex 
-               items-center gap-1
-              "
+        absolute
+        top-6
+        right-2
+        bg-white
+        rounded-3xl
+        shadow-lg
+        px-5
+        py-3
+        flex
+        items-center
+        gap-1
+      "
             >
               <VideocamOutlinedIcon sx={{ color: "#0F8A6C", fontSize: 28 }} />
               <Box className="flex flex-col">
@@ -229,26 +249,28 @@ const Hero = () => {
                   Consult Online
                 </Typography>
                 <Typography
-                  sx={{ fontSize: 11, color: "text.secondary", marginTop: 0.5 }}
+                  sx={{ fontSize: 11, color: "text.secondary", mt: 0.5 }}
                 >
                   Connect in Few Seconds
                 </Typography>
               </Box>
             </Box>
 
+            {/* Find Doctors */}
             <Box
               className="
-              absolute
-              left-0
-              top-28
-              bg-white
-              rounded-3xl
-              shadow-lg
-              px-5
-              py-3
-              flex
-              items-center gap-1 
-              "
+        absolute
+        left-0
+        top-28
+        bg-white
+        rounded-3xl
+        shadow-lg
+        px-5
+        py-3
+        flex
+        items-center
+        gap-1
+      "
             >
               <PersonSearchOutlinedIcon
                 sx={{ color: "#0F8A6C", fontSize: 28 }}
@@ -264,7 +286,7 @@ const Hero = () => {
                     fontSize: 11,
                     color: "text.secondary",
                     lineHeight: 1.2,
-                    marginTop: 0.5,
+                    mt: 0.5,
                   }}
                 >
                   Verified specialists
@@ -272,18 +294,21 @@ const Hero = () => {
               </Box>
             </Box>
 
+            {/* Lab Tests */}
             <Box
               className="
-              absolute
-              bottom-7
-              left-25
-              bg-white
-              rounded-3xl
-              shadow-lg
-              px-5
-              py-4
-              flex gap-1 items-center
-              "
+        absolute
+        bottom-7
+        left-25
+        bg-white
+        rounded-3xl
+        shadow-lg
+        px-5
+        py-4
+        flex
+        items-center
+        gap-1
+      "
             >
               <ScienceOutlinedIcon sx={{ color: "#0F8A6C", fontSize: 28 }} />
               <Box className="flex flex-col">
@@ -297,7 +322,7 @@ const Hero = () => {
                     fontSize: 11,
                     color: "text.secondary",
                     lineHeight: 1.2,
-                    marginTop: 0.5,
+                    mt: 0.5,
                   }}
                 >
                   Book tests at home
