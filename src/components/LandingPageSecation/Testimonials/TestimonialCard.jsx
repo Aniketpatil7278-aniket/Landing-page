@@ -13,7 +13,7 @@ const TestimonialCard=({item})=>{
             <Typography fontWeight={400}>{item.rating}/5</Typography>
           </Box>
 
-          <Typography fontSize={20} mb={1} fontWeight={500}>
+          <Typography fontSize={20} mb={2} fontWeight={500}>
             {item.title}
           </Typography>
 
