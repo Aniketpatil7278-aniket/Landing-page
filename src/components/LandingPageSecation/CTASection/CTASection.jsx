@@ -3,10 +3,12 @@ import {
   Button,
   Card,
   CardContent,
-  
   Typography,
 } from "@mui/material";
 import Grid from "@mui/material/Grid";
+
+import { Icon } from "@iconify/react";
+
 import doctorImage from "../../../assets/Doctorfamily.png";
 
 const CTASection = () => {
@@ -62,6 +64,7 @@ const CTASection = () => {
               <Box className="flex flex-col gap-4 max-w-90 mt-10">
                 <Button
                   variant="contained"
+                  startIcon={<Icon icon="uis:calender" />}
                   sx={{
                     bgcolor: "#0D8B72",
                     height: "48px",
@@ -76,6 +79,7 @@ const CTASection = () => {
 
                 <Button
                   variant="outlined"
+                  startIcon={<Icon icon="tabler:video" />}
                   sx={{
                     borderColor: "#096B58",
                     color: "#0D9488",
