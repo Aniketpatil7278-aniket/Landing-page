@@ -32,7 +32,7 @@ const SearchSection = () => {
       lg:px-8
       -mt-10
       relative
-      z-20
+      py-12
       "
     >
       {/* Search Box */}
