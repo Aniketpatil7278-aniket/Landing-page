@@ -36,12 +36,19 @@ const ChooseCard = ({ item }) => {
           </Typography>
         </Box>
 
-        <Typography sx={{color:"#0D9488", fontSize:"14px", mb:1}}>{item.subtitle}</Typography>
+        <Typography sx={{ color: "#0D9488", fontSize: "14px", mb: 1 }}>
+          {item.subtitle}
+        </Typography>
 
         <Box className="mt-auto">
           {item.points.map((p) => (
             <Box key={p} className="flex items-center gap-2 mb-2">
-              <CheckCircleIcon height="24" color="#0D9488" />
+              <Icon
+                icon="charm:tick"
+                color="#0D9488"
+                height={16}
+                width={16}
+              />
               <Typography variant="body2" color="textSecondary">
                 {p}
               </Typography>

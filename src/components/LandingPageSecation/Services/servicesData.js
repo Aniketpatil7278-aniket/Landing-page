@@ -4,37 +4,38 @@ import VaccinesOutlinedIcon from "@mui/icons-material/VaccinesOutlined";
 import CreateNewFolderOutlinedIcon from "@mui/icons-material/CreateNewFolderOutlined";
 import VerifiedUserOutlinedIcon from "@mui/icons-material/VerifiedUserOutlined";
 import SettingsRemoteOutlinedIcon from "@mui/icons-material/SettingsRemoteOutlined";
+
 const services = [
   {
     title: "Doctor Consultation",
     description: "Book appointments with verified doctors across specialities.",
-    icon: MedicalServicesOutlinedIcon,
+    icon: "hugeicons:doctor-01",
   },
   {
     title: "Lab Tests",
     description: "Book lab tests at home with certified laboratories.",
-    icon: BiotechOutlinedIcon,
+    icon: "hugeicons:ai-dna",
   },
   {
     title: "Online Pharmacy",
     description:
       "Order medicines online and get them delivered to your doorstep.",
-    icon: VaccinesOutlinedIcon,
+    icon: "mage:tablet",
   },
   {
     title: "Health Records",
     description: "Access prescriptions, reports and medical history securely.",
-    icon: CreateNewFolderOutlinedIcon,
+    icon: "solar:folder-linear",
   },
   {
     title: "Insurance Claims",
     description: "Verify coverage, file claims and track approvals.",
-    icon: VerifiedUserOutlinedIcon,
+    icon: "material-symbols:privacy-tip",
   },
   {
     title: "Remote Monitoring",
     description: "Track your vitals and stay connected with your care team.",
-    icon: SettingsRemoteOutlinedIcon,
+    icon: "mingcute:remote-fill",
   },
 ];
 

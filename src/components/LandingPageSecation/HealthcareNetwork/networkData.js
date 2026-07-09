@@ -9,32 +9,32 @@ const networkData = [
   {
     title: "Patients",
     description: "Manage your health and access care",
-    icon: PersonalInjuryOutlinedIcon,
+    icon: "hugeicons:patient",
   },
   {
     title: "Doctors",
     description: "Doctor care and consultations",
-    icon: MedicalServicesOutlinedIcon,
+    icon: "hugeicons:doctor-01",
   },
   {
     title: "Hospitals",
     description: "Streamline optierations and patient care",
-    icon: LocalHospitalOutlinedIcon,
+    icon: "hugeicons:doctor-01",
   },
   {
     title: "Laboratories",
     description: "Accurate tests and timely reports",
-    icon: BiotechOutlinedIcon,
+    icon: "hugeicons:doctor-01",
   },
   {
     title: "Pharmacies",
     description: "Dispense and deliver medicine with ease",
-    icon: VaccinesOutlinedIcon,
+    icon: "hugeicons:doctor-01",
   },
   {
     title: "Insurance",
     description: "Simplify policies and claims",
-    icon: HealthAndSafetyOutlinedIcon,
+    icon: "hugeicons:doctor-01",
   },
 ];
 export default networkData;

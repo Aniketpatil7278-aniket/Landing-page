@@ -23,6 +23,7 @@ import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 
 import { Icon } from "@iconify/react";
 
+
 import logo from "../../assets/mainlogo.png";
 
 const menuItems = [
@@ -155,7 +156,7 @@ const Navbar = () => {
           <Box className="hidden lg:flex gap-3">
             <Button
               variant="outlined"
-              startIcon={<Icon icon="mdi:email" />}
+              startIcon={<Icon icon="mdi:user-outline" />}
               sx={{
                 textTransform: "none",
                 borderRadius: "10px",
@@ -174,7 +175,7 @@ const Navbar = () => {
 
             <Button
               variant="contained"
-              startIcon={<PermIdentityIcon />}
+              startIcon={<Icon icon="mdi:user-outline" />}
               sx={{
                 bgcolor: "#0D8B72",
                 textTransform: "none",

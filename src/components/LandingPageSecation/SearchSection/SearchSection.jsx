@@ -10,8 +10,8 @@ import {
   InputAdornment,
 } from "@mui/material";
 
-import SearchIcon from "@mui/icons-material/Search";
-import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";
+import { Icon } from "@iconify/react";
+
 
 const SearchSection = () => {
   const tags = [
@@ -60,7 +60,11 @@ const SearchSection = () => {
               }}
               startAdornment={
                 <InputAdornment position="start">
-                  <LocationOnOutlinedIcon />
+                  <Icon
+                    icon="famicons:location-outline"
+                    height={24}
+                    width={24}
+                  />
                 </InputAdornment>
               }
             >
@@ -81,7 +85,15 @@ const SearchSection = () => {
               fullWidth
               placeholder="Search Doctors, Specialities, Clinics and Hospitals..."
               slotProps={{
-                input:{startAdornment:(<SearchIcon position="start"/>)}
+                input: {
+                  startAdornment: (
+                    <Icon
+                      icon="iconamoon:search-light"
+                      height={24}
+                      width={24}
+                    />
+                  ),
+                },
               }}
               sx={{
                 "& .MuiOutlinedInput-root": {

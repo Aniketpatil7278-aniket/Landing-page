@@ -16,7 +16,7 @@ const Footer = () => {
       <Grid container spacing={6}>
         <Grid size={{ xs: 12, sm: 6, md: 3 }}>
           <img src={logo} alt="logo" />
-          <Typography color="textSecondary" lineHeight={1.8}>
+          <Typography color="textSecondary">
             One Integrated platform for all your healthcare needs. Empowering
             hospitals, Doctors and patients with AI and Technology.
           </Typography>
@@ -82,10 +82,10 @@ const Footer = () => {
           <Typography sx={{ fontWeight: "bold", mb: 3, fontSize: "18px" }}>
             Newsletter
           </Typography>
-          <Typography color="textSecondary">
+          <Typography color="textSecondary" >
             Subscribe to get latest updates!
           </Typography>
-          <Box className="flex mb-6">
+          <Box className="flex mb-6 mt-2">
             <TextField
               fullWidth
               placeholder="Enter Your Email ID"

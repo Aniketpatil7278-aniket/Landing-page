@@ -1,15 +1,8 @@
-import AutoAwesomeIcon from "@mui/icons-material/AutoAwesome";
-import CalendarTodayIcon from "@mui/icons-material/CalendarToday";
-import VideocamIcon from "@mui/icons-material/Videocam";
-import VerifiedUserOutlinedIcon from "@mui/icons-material/VerifiedUserOutlined";
-import VerifiedOutlinedIcon from "@mui/icons-material/VerifiedOutlined";
-import LockOpenOutlinedIcon from "@mui/icons-material/LockOpenOutlined";
-import SupportAgentOutlinedIcon from "@mui/icons-material/SupportAgentOutlined";
-import PersonSearchOutlinedIcon from "@mui/icons-material/PersonSearchOutlined";
-import VideocamOutlinedIcon from "@mui/icons-material/VideocamOutlined";
-import ScienceOutlinedIcon from "@mui/icons-material/ScienceOutlined";
+
 import heroImage from "../../../assets/heroImage.png";
 import { Box, Button, Grid, Typography } from "@mui/material";
+
+import { Icon } from "@iconify/react";
 
 const Hero = () => {
   return (
@@ -19,9 +12,19 @@ const Hero = () => {
     >
       <Grid container spacing={6}>
         <Grid size={{ xs: 12, lg: 6 }}>
-          <Box className="inline-flex items-center rounded-full border border-gray-200 px-4 py-2 mb-6 ">
-            <Typography sx={{ color: "#0D9488", fontSize: 14 }}>
-              <AutoAwesomeIcon /> AI-Powered Healthcare Ecosystem
+          <Box className="inline-flex items-center rounded-full border border-gray-200 px-4 py-2 mb-6">
+            <Typography
+              sx={{
+                display: "flex",
+                alignItems: "center",
+                gap: 1,
+                color: "#0D9488",
+                fontSize: 14,
+                fontWeight: 500,
+              }}
+            >
+              <Icon icon="si:ai-fill" width={24} height={24} />
+              AI-Powered Healthcare Ecosystem
             </Typography>
           </Box>
 
@@ -54,15 +57,15 @@ const Hero = () => {
           </Typography>
 
           {/* btn */}
-          <Box className="flex flex-col sm:flex-row gap-4 mt-10">
+          <Box className="flex flex-col sm:flex-row gap-8 mt-10">
             <Button
               variant="contained"
-              startIcon={<CalendarTodayIcon />}
+              startIcon={<Icon icon="uis:calender" />}
               sx={{
                 textTransform: "none",
                 bgcolor: "#0D8B72",
-                borderRadius: 8,
-                height: 55,
+                borderRadius: "8px",
+                height: 48,
                 px: 4,
               }}
             >
@@ -70,13 +73,14 @@ const Hero = () => {
             </Button>
             <Button
               variant="outlined"
-              startIcon={<VideocamIcon />}
+              startIcon={<Icon icon="tabler:video" />}
               sx={{
                 textTransform: "none",
-                borderRadius: 8,
-                height: 55,
+                borderRadius: "8px",
+                height: 48,
                 px: 4,
                 color: "#0D9488",
+                borderColor: "#0D9488",
               }}
             >
               Consult Online
@@ -102,15 +106,17 @@ const Hero = () => {
                   gap: 1.5,
                 }}
               >
-                <VerifiedUserOutlinedIcon
-                  color="success"
-                  sx={{ fontSize: 36, flexShrink: 0 }}
+                <Icon
+                  icon="codicon:workspace-trusted"
+                  color="#096B58"
+                  height={24}
+                  width={24}
                 />
                 <Box>
-                  <Typography sx={{ fontSize: 14, fontWeight: 700 }}>
+                  <Typography sx={{ fontSize: 12, fontWeight: 600 }}>
                     Trusted by
                   </Typography>
-                  <Typography sx={{ fontSize: 12 }}>1M+ Patients</Typography>
+                  <Typography sx={{ fontSize: 10 }}>1M+ Patients</Typography>
                 </Box>
               </Box>
             </Grid>
@@ -123,9 +129,11 @@ const Hero = () => {
                   height: "100%",
                 }}
               >
-                <VerifiedOutlinedIcon
-                  color="success"
-                  sx={{ fontSize: 34, flexShrink: 0 }}
+                <Icon
+                  icon="si:verified-duotone"
+                  color="#096B58"
+                  height={24}
+                  width={24}
                 />
                 <Box
                   sx={{
@@ -134,10 +142,10 @@ const Hero = () => {
                     justifyContent: "center",
                   }}
                 >
-                  <Typography sx={{ fontSize: 14, fontWeight: 700 }}>
+                  <Typography sx={{ fontSize: 12, fontWeight: 600 }}>
                     Verified
                   </Typography>
-                  <Typography sx={{ fontSize: 12 }}>
+                  <Typography sx={{ fontSize: 10 }}>
                     Healthcare Experts
                   </Typography>
                 </Box>
@@ -152,9 +160,11 @@ const Hero = () => {
                   height: "100%",
                 }}
               >
-                <LockOpenOutlinedIcon
-                  color="success"
-                  sx={{ fontSize: 34, flexShrink: 0 }}
+                <Icon
+                  icon="grommet-icons:secure"
+                  color="#096B58"
+                  height={24}
+                  width={24}
                 />
                 <Box
                   sx={{
@@ -163,10 +173,10 @@ const Hero = () => {
                     justifyContent: "center",
                   }}
                 >
-                  <Typography sx={{ fontSize: 14, fontWeight: 700 }}>
+                  <Typography sx={{ fontSize: 12, fontWeight: 600 }}>
                     Secure & Confidential
                   </Typography>
-                  <Typography sx={{ fontSize: 12 }}>
+                  <Typography sx={{ fontSize: 10 }}>
                     Your data is protected
                   </Typography>
                 </Box>
@@ -182,15 +192,17 @@ const Hero = () => {
                   height: "100%",
                 }}
               >
-                <SupportAgentOutlinedIcon
-                  color="success"
-                  sx={{ fontSize: 36, flexShrink: 0 }}
+                <Icon
+                  icon="gala:secure"
+                  color="#096B58"
+                  height={24}
+                  width={24}
                 />
                 <Box>
-                  <Typography sx={{ fontSize: 14, fontWeight: 700 }}>
+                  <Typography sx={{ fontSize: 12, fontWeight: 600 }}>
                     24/7 Care
                   </Typography>
-                  <Typography sx={{ fontSize: 12 }}>
+                  <Typography sx={{ fontSize: 10 }}>
                     We’re here for you
                   </Typography>
                 </Box>
@@ -226,25 +238,16 @@ const Hero = () => {
             </Box>
 
             {/* Consult Online */}
-            <Box
-              className="
-        absolute
-        top-6
-        right-2
-        bg-white
-        rounded-3xl
-        shadow-lg
-        px-5
-        py-3
-        flex
-        items-center
-        gap-1
-      "
-            >
-              <VideocamOutlinedIcon sx={{ color: "#0F8A6C", fontSize: 28 }} />
+            <Box className="absolute top-6 right-2  bg-white rounded-3xl shadow-lg px-5 py-3 flex items-center gap-3 ">
+              <Icon
+                icon="tabler:video"
+                color="#096B58"
+                height={24}
+                width={24}
+              />
               <Box className="flex flex-col">
                 <Typography
-                  sx={{ fontSize: 14, fontWeight: 800, lineHeight: 1.2 }}
+                  sx={{ fontSize: 14, fontWeight: 600, lineHeight: 1.2 }}
                 >
                   Consult Online
                 </Typography>
@@ -257,27 +260,16 @@ const Hero = () => {
             </Box>
 
             {/* Find Doctors */}
-            <Box
-              className="
-        absolute
-        left-0
-        top-28
-        bg-white
-        rounded-3xl
-        shadow-lg
-        px-5
-        py-3
-        flex
-        items-center
-        gap-1
-      "
-            >
-              <PersonSearchOutlinedIcon
-                sx={{ color: "#0F8A6C", fontSize: 28 }}
+            <Box className=" absolute left-0 top-28  bg-white rounded-3xl shadow-lg px-5 py-3 flex items-center gap-3 ">
+              <Icon
+                icon="icon-park-outline:appointment"
+                color="#096B58"
+                height={24}
+                width={24}
               />
               <Box className="flex flex-col">
                 <Typography
-                  sx={{ fontSize: 14, fontWeight: 800, lineHeight: 1.2 }}
+                  sx={{ fontSize: 14, fontWeight: 600, lineHeight: 1.2 }}
                 >
                   Find Doctors
                 </Typography>
@@ -295,25 +287,16 @@ const Hero = () => {
             </Box>
 
             {/* Lab Tests */}
-            <Box
-              className="
-        absolute
-        bottom-7
-        left-25
-        bg-white
-        rounded-3xl
-        shadow-lg
-        px-5
-        py-4
-        flex
-        items-center
-        gap-1
-      "
-            >
-              <ScienceOutlinedIcon sx={{ color: "#0F8A6C", fontSize: 28 }} />
+            <Box className=" absolute bottom-7 left-25  bg-white rounded-3xl shadow-lg px-5 py-4 flex items-center gap-3 ">
+              <Icon
+                icon="streamline-ultimate:lab-tube-experiment"
+                color="#096B58"
+                height={24}
+                width={24}
+              />
               <Box className="flex flex-col">
                 <Typography
-                  sx={{ fontSize: 14, fontWeight: 800, lineHeight: 1.2 }}
+                  sx={{ fontSize: 14, fontWeight: 600, lineHeight: 1.2 }}
                 >
                   Lab Tests
                 </Typography>
