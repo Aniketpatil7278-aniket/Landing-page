@@ -9,7 +9,7 @@ const ChooseCard = ({ item }) => {
   return (
     <Card
       elevation={1}
-      className="h-full rounded-3xl border border-gray-200 hover:shadow-2xl transition-all duration-300 hover: -translate-y-2"
+      className="h-full rounded-3xl border border-gray-200 hover:shadow-2xl transition-all duration-300 hover: translate-y-2"
     >
       <CardContent className="p-6 flex flex-col h-full">
         <img
